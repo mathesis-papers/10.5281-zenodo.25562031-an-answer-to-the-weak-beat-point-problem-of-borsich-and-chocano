@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 57719,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "3d977796ef538c0506b2fab0b3ada196b53902e8d769f504c9fef1d11a10c276",
+      "sha256": "3d977796ef538c0506b2fab0b3ada196b53902e8d769f504c9fef1d11a10c276"
+    },
+    "source": {
+      "bytes": 4481,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "e9d32c68a77fa3155f2b70648607140dd0b339df8429e4493c860fa32f1d66c5",
+      "sha256": "e9d32c68a77fa3155f2b70648607140dd0b339df8429e4493c860fa32f1d66c5"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the Open problem of Borsich and Chocano (arXiv:2604.26730v3, §4.1, p. 8) by using translations to show that among non-compact T₀ Alexandroff paratopological groups, exactly the nondiscrete ones have a weak beat point. The characterization holds without the non-compactness assumption. In the nondiscrete case both punctured minimal sets at every point are contractible. Deleting any subset bounded above and below in each connected component preserves the homotopy type.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "cc2b9d7054213d280c967d4c387cc952d62b2318",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 57719,
+      "sha256": "3d977796ef538c0506b2fab0b3ada196b53902e8d769f504c9fef1d11a10c276",
+      "url": "/api/v1/collected-papers/borsich-chocano-2026-weak-beat-points/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T10:42:58.454481355Z",
+    "record": "borsich-chocano-2026-weak-beat-points",
+    "repository_name": "10.5281-zenodo.25562031-an-answer-to-the-weak-beat-point-problem-of-borsich-and-chocano",
+    "source": {
+      "bytes": 4481,
+      "sha256": "e9d32c68a77fa3155f2b70648607140dd0b339df8429e4493c860fa32f1d66c5",
+      "url": "/api/v1/collected-papers/borsich-chocano-2026-weak-beat-points/files/source?version=1"
+    },
+    "title": "An answer to the weak beat point problem of Borsich and Chocano",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T10:42:58.454481355Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "borsich-chocano-2026-weak-beat-points"
+  }
+}

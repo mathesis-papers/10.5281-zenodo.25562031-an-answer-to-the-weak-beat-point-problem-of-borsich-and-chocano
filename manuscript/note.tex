@@ -1,0 +1,228 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={An answer to the weak beat point problem of Borsich and Chocano},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Alexandroff paratopological groups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{An answer to the weak beat point problem\\of Borsich and Chocano}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{22 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the Open problem of Borsich and Chocano
+\cite[\S4.1, p.~8]{BC} (arXiv:2604.26730v3) by using translations to show
+that among non-compact $T_0$ Alexandroff paratopological
+groups, exactly the nondiscrete ones have a weak beat point. The characterization holds without the
+non-compactness assumption. In the nondiscrete case both punctured minimal
+sets at every point are contractible. Deleting any subset bounded above and
+below in each connected component preserves the homotopy type.
+\end{abstract}
+
+\section{The question}
+
+Borsich and Chocano pose the following Open problem just after the proof
+of Theorem~4.8 in \cite[\S4.1, p.~8]{BC}.
+\begin{quote}
+\textit{can we characterize non-compact Alexandroff paratopological groups with a weak beat point?}
+\end{quote}
+The answer is yes. Discreteness alone decides the question, and infinite
+discrete groups show why the distinction matters even in the non-compact case.
+
+We follow \cite[Definitions~2.1--2.2 and Remark~2.4, pp.~2--3]{BC}.
+A paratopological group has continuous multiplication. An Alexandroff
+topology is closed under arbitrary intersections of open sets. We use
+the standing $T_0$ convention of \cite[p.~3]{BC}. Write $x\le y$ if every
+open set containing $y$ contains $x$. This is a partial order since $T_0$
+gives antisymmetry. The least open and least closed sets containing $x$ are
+\[
+ U_x=\{y:y\le x\},\qquad F_x=\{y:x\le y\}.
+\]
+Indeed $U_x$ is the intersection of all open neighbourhoods of $x$ and
+$F_x$ is the closure of $\{x\}$. Open sets are precisely lower sets,
+since a lower set is the union of its points' least open sets. Subspaces
+inherit the restricted order and its lower-set topology. Thus continuous
+maps between these spaces are exactly the order-preserving maps.
+
+We use Barmak and Minian's finite-space definition
+\cite[Definition~3.1, p.~6]{BM} at arbitrary cardinality. A point $x$ is
+a \emph{weak beat point} if at least one of $U_x\setminus\{x\}$ and
+$F_x\setminus\{x\}$ is contractible. This means that its identity map is
+homotopic to a constant at a point of the subspace.
+
+\begin{theorem}\label{thm:main}
+A $T_0$ Alexandroff paratopological group $G$ has a weak beat point
+if and only if its topology is nondiscrete. In that case, for every
+$x\in G$, both the smallest open set containing $x$ and the smallest
+closed set containing $x$ are contractible after removal of $x$.
+\end{theorem}
+
+\section{A common bound as a continuous map}
+
+We use the comparison principle of \cite[Theorem~2.7, p.~4]{BC}.
+For continuous maps $f\le g$ pointwise, take $f$ for $0\le t<1$ and
+$g$ at $t=1$, as in \cite[p.~4, after Example~4]{BG}. For an open
+lower set $V$ in the target the inverse image is
+\[
+ ([0,1)\times f^{-1}(V))\ \cup\ ([0,1]\times g^{-1}(V)),
+\]
+since $g^{-1}(V)\subseteq f^{-1}(V)$. This is open for the usual
+interval topology, so the two maps are homotopic.
+
+As in \cite[Theorem~4.4, p.~7]{BC}, left and right translations are homeomorphisms, as their inverses
+are translations. They therefore preserve and reflect order. We use
+the common-bound formula of Borsich and Chocano
+\cite[proof of Theorem~3.1, p.~4]{H} (journal version, Lemma~3.1).
+For $s\le u,c$ it gives
+\[
+                 u\le us^{-1}c\ge c .
+\]
+Indeed $1\le s^{-1}c$ and $1\le us^{-1}$, where $1$ is the identity.
+Multiply the first inequality on the left by $u$ and the second on
+the right by $c$. Both comparisons reverse when $u,c\le s$.
+Fixing $s$ and $c$ turns this common bound into a translation of $u$.
+
+\begin{lemma}\label{lem:bound}
+In a $T_0$ Alexandroff paratopological group, every nonempty upper set
+with a lower bound is contractible. Every nonempty lower set with an
+upper bound is also contractible. The order is given by $x\le y$ when
+every open neighbourhood of $y$ contains $x$.
+\end{lemma}
+\begin{proof}
+For the upper set choose a lower bound $s$ and a member $c$.
+The map $u\mapsto us^{-1}c$ stays in the set because it dominates $u$.
+It is continuous and dominates the constant $c$ as well. Comparison
+therefore contracts the set to $c$. For the lower set take an upper
+bound $s$ and a member $c$. The same map now lies below both maps
+and stays in the lower set.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+In a discrete group both punctures are empty, so neither has a contraction
+point. Otherwise some $U_y$ contains $z\ne y$. Translating $z<y$ gives
+$1<a=z^{-1}y$, whence $a^{-1}<1$. Thus $xa^{-1}<x<xa$ for every $x$.
+The two punctures are nonempty, one a lower set bounded above by $x$
+and the other an upper set bounded below by $x$. Apply Lemma~\ref{lem:bound}.
+\end{proof}
+
+\begin{corollary}\label{cor:intersection}
+Let $S$ be a nonempty subset of a $T_0$ Alexandroff paratopological group.
+For each $x\in S$ let $U_x$ and $F_x$ be the least open and least closed
+sets containing $x$. Each of the following sets is contractible if nonempty.
+\[
+ \bigcap_{x\in S}(U_x\setminus\{x\}),\qquad
+ \bigcap_{x\in S}(F_x\setminus\{x\}).
+\]
+\end{corollary}
+\begin{proof}
+In the open case any one of the indexing points bounds the intersection
+from above. In the closed case it bounds it from below. The intersections
+are respectively lower and upper sets, so Lemma~\ref{lem:bound} applies.
+\end{proof}
+
+\section{Deleting bounded sets}
+
+For finite $T_0$ spaces Barmak and Minian
+\cite[Proposition~3.2, p.~6]{BM} show that deleting one weak point
+induces a weak homotopy equivalence. In the group setting a translation
+on one lower set per component gives an explicit homotopy inverse for simultaneous
+deletions, even of infinitely many points.
+
+\begin{theorem}\label{thm:delete}
+Let $G$ be a nondiscrete $T_0$ Alexandroff paratopological group.
+Write $x\le y$ when every open neighbourhood of $y$ contains $x$.
+Let $D\subseteq G$. In each connected component $C$ meeting $D$, suppose
+there are $l,h\in C$ with $l\le d\le h$ for all $d\in D\cap C$.
+Then the inclusion $G\setminus D\hookrightarrow G$ is a homotopy equivalence.
+\end{theorem}
+\begin{proof}
+Comparable points belong to the same component, since the two-point
+subspace is connected. On each component meeting $D$ choose bounds
+$l,h$ as above and a point $c<l$, possible by the proof of
+Theorem~\ref{thm:main}. Define
+\[
+ r(u)=\begin{cases}uh^{-1}c& u\le h,\\ u&u\not\le h.\end{cases}
+\]
+If $u\le h$, then $r(u)\le u$ and $r(u)\le c<l$, so $r(u)$ stays in
+the component and avoids $D$. If $u\not\le h$, then $u\notin D$.
+Use the identity on components disjoint from $D$.
+
+Each piece preserves order. If $u\le v$ crosses the boundary,
+then $u\le h$ and $v\not\le h$, so $r(u)\le u\le v=r(v)$. Thus
+$r:G\to G\setminus D$ is continuous. Both composites lie below the respective identities, hence are homotopic to them.
+\end{proof}
+
+\begin{corollary}
+Deleting a subset that meets each connected component of a nondiscrete
+$T_0$ Alexandroff paratopological group in finitely many points gives
+an inclusion that is a homotopy equivalence.
+\end{corollary}
+\begin{proof}
+We adapt the proof of \cite[Theorem~3.1, p.~4]{H}. Any two points of a component have a common upper bound and a common
+lower bound. Indeed, the equivalence classes generated by comparability
+are both open and closed, being lower and upper sets. Hence points of
+a component are joined by a finite zigzag of comparisons. Starting at
+its first point, maintain an upper bound $u$ of the points seen. A down
+step leaves it valid. For an up step $s\le v$ from the current point
+$s$, replace $u$ by $us^{-1}v$. Reverse the inequalities for lower bounds.
+All bounds stay in the component. Iterating the pairwise assertion gives
+bounds for each nonempty finite intersection with the deleted set, as
+required by Theorem~\ref{thm:delete}.
+\end{proof}
+
+\paragraph{The integer grid.}
+In the coordinatewise ordered additive group $\mathbb Z^2$ with the
+lower-set topology \cite[Example~4.7, p.~7]{BC}, every point is a weak beat point
+by Theorem~\ref{thm:main}. No point is an ordinary beat point
+\cite[Definition~2.8, p.~4]{BC}. At zero the strict upper set has
+two minimal elements $e_1=(1,0)$ and $e_2=(0,1)$, so has no minimum,
+and negation gives the dual obstruction. Translation handles all points.
+In fact the complement of zero is no retract. A retraction would fix
+$\pm e_i$ and hence send zero to a point $p$ satisfying
+$-e_i\le p\le e_i$ for both $i=1,2$. This forces $p=0$.
+
+\paragraph{Formal scope.}
+In Lean,
+\href{https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/Topology/TopologicalGroups/WeakBeatPoints.lean}{\texttt{weakBeatPoint\_classification}}
+proves Theorem~\ref{thm:main}, including both puncture contractions.
+The general bound lemma, the intersection and deletion results and
+the grid example have written proofs.
+
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{3pt}
+\bibitem{BC} Tayomara Borsich and Pedro J. Chocano,
+\emph{On the existence and properties of Alexandroff paratopological groups},
+\href{https://arxiv.org/pdf/2604.26730v3}{arXiv:2604.26730v3} (2026).
+\bibitem{BM} Jonathan Ariel Barmak and Elias Gabriel Minian,
+\emph{Simple Homotopy Types and Finite Spaces},
+\href{https://arxiv.org/pdf/math/0611158v2}{arXiv:math/0611158v2} (2006).
+\bibitem{BG} Jonathan Ariel Barmak and Juan Galotto,
+\emph{Directed systems of A-spaces and weak cores},
+\href{https://arxiv.org/pdf/2611.09886v1}{arXiv:2611.09886v1} (2026).
+\bibitem{H} Tayomara Borsich and Pedro J. Chocano,
+\emph{On continuous homomorphisms from Alexandroff paratopological groups into topological groups},
+\href{https://arxiv.org/pdf/2605.29347v2}{arXiv:2605.29347v2} (2026).
+\href{https://doi.org/10.1016/j.bulsci.2026.103964}{Bull. Sci. Math. 214 (2027), 103964}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
