@@ -5,13 +5,15 @@
 We answer the Open problem of Borsich and Chocano (arXiv:2604.26730v3, §4.1, p. 8) by using translations to show that among non-compact T₀ Alexandroff paratopological groups, exactly the nondiscrete ones have a weak beat point. The characterization holds without the non-compactness assumption. In the nondiscrete case both punctured minimal sets at every point are contractible. Deleting any subset bounded above and below in each connected component preserves the homotopy type.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25562032](https://doi.org/10.5281/zenodo.25562032)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25562031](https://doi.org/10.5281/zenodo.25562031)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [borsich-chocano-2026-weak-beat-points](https://mathesis-omega-research.apps.chrono-ai.fun/papers/borsich-chocano-2026-weak-beat-points?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). An answer to the weak beat point problem of Borsich and Chocano. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/borsich-chocano-2026-weak-beat-points?version=1
+Haobo Ma, Wenlin Zhang (2026). An answer to the weak beat point problem of Borsich and Chocano. Mathesis, version 1. https://doi.org/10.5281/zenodo.25562032
 
 ## Statement progress
 
